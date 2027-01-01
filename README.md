@@ -26,17 +26,17 @@ A large logo drawn with half blocks in your terminal's own palette, beside a fra
 
 ## Install
 
-Download a binary from the [latest release](https://github.com/vam0laa/sincefetch/releases/latest) and put it on your `PATH`:
+Download a binary from the [latest release](https://github.com/0xniri/sincefetch/releases/latest) and put it on your `PATH`:
 
 ```sh
-curl -LO https://github.com/vam0laa/sincefetch/releases/latest/download/sincefetch-linux-amd64.tar.gz
+curl -fLO https://github.com/0xniri/sincefetch/releases/latest/download/sincefetch-linux-amd64.tar.gz
 tar -xzf sincefetch-linux-amd64.tar.gz && install -Dm755 sincefetch ~/.local/bin/sincefetch
 ```
 
 Or build it (Go 1.22 or newer, no dependencies):
 
 ```sh
-git clone https://github.com/vam0laa/sincefetch && cd sincefetch && make install
+git clone https://github.com/0xniri/sincefetch && cd sincefetch && make install
 ```
 
 ## Use
