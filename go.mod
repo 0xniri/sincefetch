@@ -1,3 +1,3 @@
-module github.com/vam0laa/sincefetch
+module github.com/0xniri/sincefetch
 
 go 1.22
